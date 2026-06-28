@@ -5,16 +5,6 @@
 📍 Pune, Maharashtra, India  
 🟢 Open to Data Analyst roles
 
-## About Me:-
-Final-year AI & Data Science undergrad at ICEM, Pune, with real-world experience turning raw data into decisions that matter.
-
-I interned at Elevate Labs as a Data Analyst — built Power BI dashboards, ran ETL pipelines in Python and Excel, and delivered insights to stakeholders across teams. My project work includes analyzing 10,000+ student records to surface placement trends across 15+ colleges, using statistical analysis and drill-through Power BI dashboards to help institutions act faster.
-
-Tech stack: Python, SQL, Power BI, Pandas, NumPy, Scikit-learn, MySQL, MongoDB.
-
-Beyond the data, I've led as President of FESA and VP of NEXA — so I know how to drive initiatives, communicate across teams, and get things done.
-
-Looking for a Data Analyst role at a startup where I can contribute from day one, grow fast, and help build something meaningful with data.
 
 ---
 
